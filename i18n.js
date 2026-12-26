@@ -17,6 +17,7 @@ const pDict = {
 
 function setPortfolioLang(lang) {
   localStorage.setItem('lang', lang);
+  document.documentElement.lang = lang;
   document.querySelectorAll('span, h1, h2, h3, p, a, div, button').forEach(el => {
     el.childNodes.forEach(node => {
       if (node.nodeType === 3 && node.textContent.trim()) {
