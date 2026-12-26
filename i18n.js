@@ -1,4 +1,8 @@
 const pDict = {
+  "1991–2026 • автообновление": { en: "1991–2026 • auto-updated", pt: "1991–2026 • atualização automática" },
+  "Россияне в Бразилии": { en: "Russians in Brazil", pt: "Russos no Brasil" },
+  "Регистрации и заявления об убежище по открытым данным.": { en: "Registrations and asylum applications from open data.", pt: "Registros e pedidos de refúgio em dados abertos." },
+  "Открыть →": { en: "Open →", pt: "Abrir →" },
   "Портфолио исследований • @tulpsred": { en: "Research Portfolio • @tulpsred", pt: "Portfólio de Pesquisa • @tulpsred" },
   "Карты, данные и социальная аналитика": { en: "Maps, Data & Social Analytics", pt: "Mapas, Dados e Análise Social" },
   "Интерактивные проекты на стыке дата-журналистики, пространственного анализа и критической социологии.": { en: "Interactive projects at the intersection of data journalism, spatial analysis, and critical sociology.", pt: "Projetos interativos na interseção entre jornalismo de dados, análise espacial e sociologia crítica." },
