@@ -1,8 +1,8 @@
 const pDict = {
-  "1991–2026 • автообновление": { en: "1991–2026 • auto-updated", pt: "1991–2026 • atualização automática" },
-  "Россияне в Бразилии": { en: "Russians in Brazil", pt: "Russos no Brasil" },
-  "Регистрации и заявления об убежище по открытым данным.": { en: "Registrations and asylum applications from open data.", pt: "Registros e pedidos de refúgio em dados abertos." },
-  "Открыть →": { en: "Open →", pt: "Abrir →" },
+  "1991–2026 • Автообновление • RU / EN / PT": { en: "1991–2026 • Auto-Updating • RU / EN / PT", pt: "1991–2026 • Atualização Automática • RU / EN / PT" },
+  "Россияне в Бразилии: 1991 — сегодня": { en: "Russians in Brazil: 1991 — Present", pt: "Russos no Brasil: 1991 — Presente" },
+  "Мониторинг современной российской эмиграции по реестрам Федеральной полиции (SisMigra) и UNHCR: динамика регистраций, города расселения (феномен Флорианополиса), основания ВНЖ и корреляции с экономикой штатов.": { en: "Monitoring modern Russian emigration via Federal Police (SisMigra) and UNHCR registries: residency trends, settlement cities (the Florianópolis phenomenon), legal grounds, and state economic correlations.", pt: "Monitoramento da emigração russa contemporânea pelos registros da Polícia Federal (SisMigra) e ACNUR: dinâmica de registros, cidades de destino (fenômeno Florianópolis), amparo legal e correlações econômicas." },
+  "Открыть исследование →": { en: "Open research →", pt: "Abrir pesquisa →" }
   "Портфолио исследований • @tulpsred": { en: "Research Portfolio • @tulpsred", pt: "Portfólio de Pesquisa • @tulpsred" },
   "Карты, данные и социальная аналитика": { en: "Maps, Data & Social Analytics", pt: "Mapas, Dados e Análise Social" },
   "Интерактивные проекты на стыке дата-журналистики, пространственного анализа и критической социологии.": { en: "Interactive projects at the intersection of data journalism, spatial analysis, and critical sociology.", pt: "Projetos interativos na interseção entre jornalismo de dados, análise espacial e sociologia crítica." },
