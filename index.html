@@ -35,10 +35,17 @@
 <body>
 <div class="container">
   <header class="hero">
-  <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
-  <img src="images/logo.jpg" alt="@tulpsred" style="width:40px;height:40px;border-radius:8px;object-fit:cover;">
-  <span class="kicker" style="margin:0;">Портфолио исследований • @tulpsred</span>
-</div>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:16px;">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <img src="images/logo.jpg" alt="@tulpsred" style="width:40px;height:40px;border-radius:8px;object-fit:cover;">
+        <span class="kicker" style="margin:0;">Портфолио исследований • @tulpsred</span>
+      </div>
+      <div style="display:flex;gap:10px;font-size:13px;">
+        <button onclick="setPortfolioLang('ru')" class="p-lang" data-l="ru" style="border:0;background:none;cursor:pointer;padding:2px 4px;">RU</button>
+        <button onclick="setPortfolioLang('en')" class="p-lang" data-l="en" style="border:0;background:none;cursor:pointer;padding:2px 4px;">EN</button>
+        <button onclick="setPortfolioLang('pt')" class="p-lang" data-l="pt" style="border:0;background:none;cursor:pointer;padding:2px 4px;">PT</button>
+      </div>
+    </div>
     <h1>Карты, данные и социальная аналитика</h1>
     <p>Интерактивные проекты на стыке дата-журналистики, пространственного анализа и критической социологии.</p>
     <a href="https://tulpsred.github.io/brazil-analytics/index.html" class="hero-btn">Исследование Бразилии →</a>
