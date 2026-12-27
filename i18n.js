@@ -39,3 +39,8 @@ function setPortfolioLang(lang) {
 document.addEventListener('DOMContentLoaded', () => {
   setPortfolioLang(localStorage.getItem('lang') || 'ru');
 });
+const fav = document.createElement('link');
+fav.rel = 'icon';
+const ns = ['http:/', 'www.w3.org', '2000', 'svg'].join('/');
+fav.href = `data:image/svg+xml,<svg xmlns='${ns}' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231F2421'/><path d='M32 34c-9 0-15-7-15-16 0-4 2-7 5-9l5 6 5-8 5 8 5-6c3 2 5 5 5 9 0 9-6 16-15 16z' fill='%23E11D48'/><path d='M30 34h4v20h-4z' fill='%232E7D5B'/><path d='M32 46c-5-4-11-3-13 1 4 3 9 3 13-1zm0 0c5-4 11-3 13 1-4 3-9 3-13-1z' fill='%232E7D5B'/></svg>`;
+document.head.appendChild(fav);
