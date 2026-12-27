@@ -1,8 +1,4 @@
 const pDict = {
-  "1991–2026 • Автообновление • RU / EN / PT": { en: "1991–2026 • Auto-Updating • RU / EN / PT", pt: "1991–2026 • Atualização Automática • RU / EN / PT" },
-  "Россияне в Бразилии: 1991 — сегодня": { en: "Russians in Brazil: 1991 — Present", pt: "Russos no Brasil: 1991 — Presente" },
-  "Мониторинг современной российской эмиграции по реестрам Федеральной полиции (SisMigra) и UNHCR: динамика регистраций, города расселения (феномен Флорианополиса), основания ВНЖ и корреляции с экономикой штатов.": { en: "Monitoring modern Russian emigration via Federal Police (SisMigra) and UNHCR registries: residency trends, settlement cities (the Florianópolis phenomenon), legal grounds, and state economic correlations.", pt: "Monitoramento da emigração russa contemporânea pelos registros da Polícia Federal (SisMigra) e ACNUR: dinâmica de registros, cidades de destino (fenômeno Florianópolis), amparo legal e correlações econômicas." },
-  "Открыть исследование →": { en: "Open research →", pt: "Abrir pesquisa →" }
   "Портфолио исследований • @tulpsred": { en: "Research Portfolio • @tulpsred", pt: "Portfólio de Pesquisa • @tulpsred" },
   "Карты, данные и социальная аналитика": { en: "Maps, Data & Social Analytics", pt: "Mapas, Dados e Análise Social" },
   "Интерактивные проекты на стыке дата-журналистики, пространственного анализа и критической социологии.": { en: "Interactive projects at the intersection of data journalism, spatial analysis, and critical sociology.", pt: "Projetos interativos na interseção entre jornalismo de dados, análise espacial e sociologia crítica." },
@@ -11,10 +7,10 @@ const pDict = {
   "2026 • 17 карт и 5 графиков • RU / EN / PT": { en: "2026 • 17 Maps & 5 Charts • RU / EN / PT", pt: "2026 • 17 Mapas e 5 Gráficos • RU / EN / PT" },
   "Бразилия в цифрах: неравенство и преступность": { en: "Brazil in Numbers: Inequality & Crime", pt: "Brasil em Números: Desigualdade e Crime" },
   "Интерактивный атлас по 5 570 муниципалитетам и 27 штатам на основе официальной статистики SINESP VDE, IBGE и IPEA.": { en: "Interactive atlas across 5,570 municipalities and 27 states based on official SINESP VDE, IBGE, and IPEA statistics.", pt: "Atlas interativo dos 5.570 municípios e 27 estados baseado em estatísticas oficiais do SINESP VDE, IBGE e IPEA." },
-  "В разработке": { en: "In Development", pt: "Em Desenvolvimento" },
-  "Следующее исследование": { en: "Upcoming Research", pt: "Próxima Pesquisa" },
-  "Новый проект по пространственной экономике и социальной статистике.": { en: "A new project on spatial economics and social statistics.", pt: "Um novo projeto sobre economia espacial e estatística social." },
-  "Скоро": { en: "Coming Soon", pt: "Em Breve" },
+  "1991–2026 • Автообновление • RU / EN / PT": { en: "1991–2026 • Auto-Updating • RU / EN / PT", pt: "1991–2026 • Atualização Automática • RU / EN / PT" },
+  "Россияне в Бразилии: 1991 — сегодня": { en: "Russians in Brazil: 1991 — Present", pt: "Russos no Brasil: 1991 — Presente" },
+  "Мониторинг современной российской эмиграции по реестрам Федеральной полиции (SisMigra) и UNHCR: динамика регистраций, города расселения (феномен Флорианополиса), основания ВНЖ и корреляции с экономикой штатов.": { en: "Monitoring modern Russian emigration via Federal Police (SisMigra) and UNHCR registries: residency trends, settlement cities (the Florianópolis phenomenon), legal grounds, and state economic correlations.", pt: "Monitoramento da emigração russa contemporânea pelos registros da Polícia Federal (SisMigra) e ACNUR: dinâmica de registros, cidades de destino (fenômeno Florianópolis), amparo legal e correlações econômicas." },
+  "Открыть исследование →": { en: "Open research →", pt: "Abrir pesquisa →" },
   "Автор проекта:": { en: "Project author:", pt: "Autor do projeto:" },
   "Данные: открытые государственные реестры": { en: "Data: open government registries", pt: "Dados: registros governamentais abertos" }
 };
